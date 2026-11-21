@@ -4,13 +4,14 @@
             "complex_modifications": {
                 "rules": [
                     {
-                        "description": "Remap Escape to Command-W in Calendar",
+                        "description": "Remap Escape to Command-W in Calendar and Fantastical",
                         "manipulators": [
                             {
                                 "conditions": [
                                     {
                                         "bundle_identifiers": [
-                                            "^com\\.apple\\.iCal$"
+                                            "^com\\.apple\\.iCal$",
+                                            "^com\\.flexibits\\.fantastical2\\.mac$"
                                         ],
                                         "type": "frontmost_application_if"
                                     }
