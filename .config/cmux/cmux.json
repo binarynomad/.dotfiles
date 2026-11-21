@@ -3,15 +3,7 @@
   "schemaVersion" : 1,
   "shortcuts" : {
     "bindings" : {
-      "showHideAllWindows" : {
-        "first" : {
-          "command" : false,
-          "control" : false,
-          "key" : "",
-          "option" : false,
-          "shift" : false
-        }
-      }
+      "showHideAllWindows" : null
     }
   }
 }
