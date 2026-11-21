@@ -2,6 +2,7 @@ tap "anomalyco/tap", "https://github.com/anomalyco/homebrew-tap.git", trusted: t
 tap "cirruslabs/cli", trusted: true
 tap "hashicorp/tap", trusted: true
 tap "johannesnagl/tap", trusted: true
+tap "minghinmatthewlam/tap"
 tap "rhettbull/osxphotos", "https://github.com/RhetTbull/homebrew-osxphotos", trusted: true
 tap "visidata/vd", "https://github.com/visidata/homebrew-vd.git", trusted: true
 tap "yetidevworks/yscan", trusted: true
@@ -211,6 +212,8 @@ brew "zoxide"
 brew "zsh-autosuggestions"
 # Fish shell like syntax highlighting for zsh
 brew "zsh-syntax-highlighting"
+# Run macOS and Linux VMs on Apple Hardware
+brew "cirruslabs/cli/tart"
 # Terraform
 brew "hashicorp/tap/terraform"
 # Export photos from Apple Photos app and query the Photos database
@@ -229,6 +232,8 @@ cask "alfred"
 cask "antigravity"
 # Inspect application bundles
 cask "apparency"
+# Application uninstaller
+cask "appcleaner"
 # Multi-track audio editor and recorder
 cask "audacity"
 # Tool to flash OS images to SD cards & USB drives
@@ -305,6 +310,8 @@ cask "notion"
 cask "obsidian"
 # Get up and running with large language models locally
 cask "ollama-app"
+# Codex-style desktop shell for pi
+cask "minghinmatthewlam/tap/pi-gui", trusted: true
 # Thumbnails, static previews, cover art and metadata for video files
 cask "quicklook-video"
 # Imaging utility to install operating systems to a microSD card
@@ -347,7 +354,7 @@ cask "vlc"
 cask "wifiman"
 # Connect to Windows
 cask "windows-app"
-# Photo viewer, image manager, image resiser and more
+# Photo viewer and image manager
 cask "xnviewmp"
 # Video communication and virtual meeting platform
 cask "zoom"
@@ -367,6 +374,7 @@ mas "Gemini", id: 463541543
 mas "iMovie", id: 408981434
 mas "Keynote", id: 409183694
 mas "MindNode Classic", id: 1289197285
+mas "MindNode Classic", id: 1289197285
 mas "Moom Classic", id: 419330170
 mas "Numbers", id: 361304891
 mas "Numbers", id: 409203825
@@ -384,3 +392,4 @@ mas "WireGuard", id: 1451685025
 uv "sqlit-tui"
 npm "@mermaid-js/mermaid-cli"
 npm "csvtojson"
+npm "pi-web-access"
