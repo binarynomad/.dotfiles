@@ -1,4 +1,4 @@
-app_version: 1.1.0-preview.1
+app_version: 1.1.0
 behavior_configs:
 - base_move_speed: 5.0
   base_wheel_speed: 16.0
@@ -10,7 +10,7 @@ behavior_configs:
   hide_location: bottom_left
   initial_action_location: system_cursor
   initial_overlay_monitor: with_mouse
-  label_chars: ASDFGHJKL
+  label_chars: ASDFGHJKLXCVBN
   modifier_tap_mask_key: auto
   mouse_value_cycle_behavior: once
   move_duration_ms: 100
