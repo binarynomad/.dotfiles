@@ -11,6 +11,7 @@ behavior_configs:
   initial_action_location: system_cursor
   initial_overlay_monitor: with_mouse
   label_chars: ASDFGHJKLXCVBN
+  label_menu_bar: true
   modifier_tap_mask_key: auto
   mouse_value_cycle_behavior: once
   move_duration_ms: 100
@@ -47,26 +48,26 @@ grid_configs:
   grid_defn:
   - border_width: 0.0
     callback: build_cell_strings
-    keys: QWERT ASDFG ZXCVB YUIOP HJKL; NM,./
-    num_cells_x: 5
-    num_cells_y: 6
+    keys: ASDFG HJKL;
+    num_cells_x: 10
+    num_cells_y: 1
   - border_width: 1.0
     callback: build_cell_strings
-    keys: ''
-    num_cells_x: 5
-    num_cells_y: 6
+    keys: QWERT YUIOP ASDFG HJKL; ZXCVB NM,./
+    num_cells_x: 1
+    num_cells_y: 30
   - border_width: 0.0
     callback: apply_strings_and_subgrid_to_cells
     keys: ''
     num_cells_x: 2
     num_cells_y: 1
-  hold_subgrid_key_for_nudge: false
-  name: position_based_16_9
+  hold_subgrid_key_for_nudge: true
+  name: position_based_columns
   nudges_per_cell: 4
   reverse_level_2_keys_on_right: false
   strategy: subgrid
-  subgrid_cols: 8
-  subgrid_mouse_action_keys: QWER UIOP ASDF JKL; ZXCV M,./
+  subgrid_cols: 10
+  subgrid_mouse_action_keys: QWERT YUIOP ASDFG HJKL; ZXCVB NM,./
   subgrid_rows: 3
 keyboard_layout:
   code_to_char:
@@ -434,7 +435,7 @@ style_configs:
   - 0.02
   - 0.04
   - 0.06
-  - 0
+  - 0.0
   char_bg_roundness: 0.25
   char_bg_width: 1.0
   char_display: all
