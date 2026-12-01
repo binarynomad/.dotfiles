@@ -1,0 +1,129 @@
+# Brewfile: Base for anyone
+
+brew "bat"
+brew "bottom"
+brew "btop"
+brew "duf"
+brew "f2"
+brew "fd"
+brew "fzf"
+brew "gh"
+brew "git"
+brew "gping"
+brew "imagemagick"
+brew "iperf3"
+brew "jq"
+brew "mas"
+brew "mtr"
+brew "ncdu"
+brew "nmap"
+brew "ripgrep"
+brew "rsync"
+brew "tmux"
+brew "tree"
+brew "watch"
+brew "yq"
+brew "zsh-autosuggestions"
+cask "font-hack-nerd-font"
+cask "google-chrome"
+cask "google-drive"
+cask "iterm2"
+cask "suspicious-package"
+cask "the-unarchiver"
+cask "vlc"
+cask "zoom"
+crew "zsh-syntax-highlighting"
+
+
+
+# General-purpose data compression with high compression ratio
+brew "xz"
+# Clone of cat(1) with syntax highlighting and Git integration
+brew "bat"
+# Resource monitor. C++ version and continuation of bashtop and bpytop
+brew "btop"
+# GNU Transport Layer Security (TLS) Library
+brew "gnutls"
+# CD/DVD/Blu-ray premastering and recording software
+brew "cdrtools"
+# Disk Usage/Free Utility - a better 'df' alternative
+brew "duf"
+# Simple, fast and user-friendly alternative to find
+brew "fd"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
+# Command-line fuzzy finder written in Go
+brew "fzf"
+# GitHub command-line tool
+brew "gh"
+# Distributed revision control system
+brew "git"
+# Open-source video transcoder available for Linux, Mac, and Windows
+brew "handbrake"
+# Tools and libraries to manipulate images in select formats
+brew "imagemagick"
+# Update of iperf: measures TCP, UDP, and SCTP bandwidth
+brew "iperf3"
+# Sort Python imports automatically
+brew "jq"
+# Mac App Store command-line interface
+brew "mas"
+# 'traceroute' and 'ping' in a single tool
+brew "mtr"
+# NCurses Disk Usage
+brew "ncdu"
+# Port scanning utility for large networks
+brew "nmap"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# File browser
+brew "ranger"
+# Rsync for cloud storage
+brew "rclone"
+# Utility that provides fast incremental file transfer
+brew "rsync"
+# Terminal multiplexer
+brew "tmux"
+# Display directories as trees (with optional color/HTML output)
+brew "tree"
+# Sends magic packets to wake up network-devices
+brew "wakeonlan"
+# Executes a program periodically, showing output fullscreen
+brew "watch"
+# LAN discovery tool with a modern TUI written in Go
+brew "whosthere"
+# Why is this running?
+brew "witr"
+# Process YAML, JSON, XML, CSV and properties documents from the CLI
+brew "yq"
+# Shell extension to navigate your filesystem faster
+brew "zoxide"
+# Fish-like fast/unobtrusive autosuggestions for zsh
+brew "zsh-autosuggestions"
+# Fish shell like syntax highlighting for zsh
+brew "zsh-syntax-highlighting"
+# Application uninstaller
+cask "appcleaner"
+# Web browser focusing on privacy
+cask "brave-browser"
+# Web browser
+cask "firefox"
+cask "font-hack-nerd-font"
+# Web browser
+cask "google-chrome"
+# Client for the Google Drive storage service
+cask "google-drive"
+# Open-source video transcoder
+cask "handbrake-app"
+# Terminal emulator as alternative to Apple's Terminal app
+cask "iterm2"
+# CSV editor
+cask "smoothcsv"
+# Application for inspecting installer packages
+cask "suspicious-package"
+# Mesh VPN based on WireGuard
+cask "the-unarchiver"
+# Multimedia player
+cask "vlc"
+# Video communication and virtual meeting platform
+cask "zoom"
