@@ -1,9 +1,11 @@
 tap "anomalyco/tap", "https://github.com/anomalyco/homebrew-tap.git", trusted: true
+tap "antoniorodr/memo"
 tap "cirruslabs/cli", trusted: true
 tap "hashicorp/tap", trusted: true
 tap "johannesnagl/tap", trusted: true
 tap "minghinmatthewlam/tap"
 tap "rhettbull/osxphotos", "https://github.com/RhetTbull/homebrew-osxphotos", trusted: true
+tap "steipete/tap"
 tap "visidata/vd", "https://github.com/visidata/homebrew-vd.git", trusted: true
 tap "yetidevworks/yscan", trusted: true
 # Next-generation aircrack with lots of new features
@@ -44,6 +46,8 @@ brew "doctl"
 brew "dtc"
 # Disk Usage/Free Utility - a better 'df' alternative
 brew "duf"
+# Command-line batch renaming tool
+brew "f2"
 # Simple, fast and user-friendly alternative to find
 brew "fd"
 # Play, record, convert, and stream select audio and video codecs
@@ -212,12 +216,14 @@ brew "zoxide"
 brew "zsh-autosuggestions"
 # Fish shell like syntax highlighting for zsh
 brew "zsh-syntax-highlighting"
+# CLI app to manage your Apple Notes and Apple reminders
+brew "antoniorodr/memo/memo", trusted: true
 # Run macOS and Linux VMs on Apple Hardware
 brew "cirruslabs/cli/tart"
 # Terraform
-brew "hashicorp/tap/terraform"
-# Export photos from Apple Photos app and query the Photos database
-brew "rhettbull/osxphotos/osxphotos"
+brew "hashicorp/tap/terraform", trusted: true
+# Fast CLI for Apple Reminders
+brew "steipete/tap/remindctl", trusted: true
 # TUI-first network scanner with ARP, mDNS, SSDP, and hostname discovery
 brew "yetidevworks/yscan/yscan"
 # Password manager that keeps all passwords secure behind one password
@@ -236,8 +242,6 @@ cask "apparency"
 cask "appcleaner"
 # Multi-track audio editor and recorder
 cask "audacity"
-# Tool to flash OS images to SD cards & USB drives
-cask "balenaetcher"
 # 3D model slicing software for 3D printers, maintained by Bambu Lab
 cask "bambu-studio"
 # Open source, extensible AI agent that goes beyond code suggestions
@@ -264,11 +268,17 @@ cask "drawio"
 cask "dropbox"
 # Matrix collaboration client
 cask "element"
+# Tool to flash OS images to SD cards & USB drives
+cask "etcher"
 # Web browser
 cask "firefox"
+# Code New Roman patched with Nerd Fonts developer icons
 cask "font-code-new-roman-nerd-font"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# Source Code Pro patched with Nerd Fonts developer icons
 cask "font-sauce-code-pro-nerd-font"
+# Ubuntu patched with Nerd Fonts developer icons
 cask "font-ubuntu-nerd-font"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
@@ -380,8 +390,8 @@ mas "Numbers", id: 409203825
 mas "Numbers", id: 361304891
 mas "Obsidian Web Clipper", id: 6720708363
 mas "Okta Verify", id: 490179405
-mas "Pages", id: 361309726
 mas "Pages", id: 409201541
+mas "Pages", id: 361309726
 mas "Remote Desktop", id: 409907375
 mas "Serial", id: 877615577
 mas "Soulver", id: 1508732804
