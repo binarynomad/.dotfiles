@@ -322,10 +322,10 @@ keymaps:
     middle click: null
     middle mouse button: E
     middle mouse button (w/o overlay): null
-    move down: J
-    move left: H
-    move right: L
-    move up: K
+    move down: CMD+J
+    move left: CMD+H
+    move right: CMD+L
+    move up: CMD+K
     release hold/drag: Escape
     repeat last mouse action: null
     right click: null
@@ -349,18 +349,24 @@ keymaps:
     toggle app enabled: null
     toggle continuous mode: null
     toggle continuous mode until closed: '1'
-    toggle free mode: null
+    toggle free mode: CMD+F9
     toggle label mode:
     - CMD+F10
     - CommandLeft tap
     toggle overlay: CMD+F11
     toggle overlay lock: null
     undo last key: Backspace
-    wheel down: U
+    wheel down:
+    - U
+    - J
     wheel down fast: null
-    wheel left: .
+    wheel left:
+    - .
+    - H
     wheel left fast: null
-    wheel right: /
+    wheel right:
+    - /
+    - L
     wheel right fast: null
     wheel step down: null
     wheel step down large: null
@@ -370,7 +376,9 @@ keymaps:
     wheel step right large: null
     wheel step up: null
     wheel step up large: null
-    wheel up: I
+    wheel up:
+    - I
+    - K
     wheel up fast: null
   name: mac
 log_level: info

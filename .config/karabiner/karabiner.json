@@ -4,23 +4,38 @@
             "complex_modifications": {
                 "rules": [
                     {
-                        "description": "Remap Escape to Command-W in Calendar and Fantastical",
+                        "description": "Map j+k to CMD+F9 (for mouseless)",
                         "manipulators": [
                             {
                                 "conditions": [
                                     {
-                                        "bundle_identifiers": [
-                                            "^com\\.apple\\.iCal$",
-                                            "^com\\.flexibits\\.fantastical2\\.mac$"
-                                        ],
-                                        "type": "frontmost_application_if"
+                                        "keyboard_types": ["ansi"],
+                                        "type": "keyboard_type_if"
                                     }
                                 ],
-                                "from": { "key_code": "escape" },
+                                "from": {
+                                    "simultaneous": [
+                                        { "key_code": "j" },
+                                        { "key_code": "k" }
+                                    ],
+                                    "simultaneous_options": {
+                                        "detect_key_down_uninterruptedly": true,
+                                        "key_down_order": "insensitive",
+                                        "key_up_order": "insensitive",
+                                        "to_after_key_up": [
+                                            {
+                                                "set_variable": {
+                                                    "name": "simultaneous_timer_triggered",
+                                                    "value": false
+                                                }
+                                            }
+                                        ]
+                                    }
+                                },
                                 "to": [
                                     {
-                                        "key_code": "w",
-                                        "modifiers": ["left_command"]
+                                        "key_code": "f9",
+                                        "modifiers": ["command"]
                                     }
                                 ],
                                 "type": "basic"
@@ -60,6 +75,30 @@
                                     {
                                         "key_code": "f11",
                                         "modifiers": ["command"]
+                                    }
+                                ],
+                                "type": "basic"
+                            }
+                        ]
+                    },
+                    {
+                        "description": "Remap Escape to Command-W in Calendar and Fantastical",
+                        "manipulators": [
+                            {
+                                "conditions": [
+                                    {
+                                        "bundle_identifiers": [
+                                            "^com\\.apple\\.iCal$",
+                                            "^com\\.flexibits\\.fantastical2\\.mac$"
+                                        ],
+                                        "type": "frontmost_application_if"
+                                    }
+                                ],
+                                "from": { "key_code": "escape" },
+                                "to": [
+                                    {
+                                        "key_code": "w",
+                                        "modifiers": ["left_command"]
                                     }
                                 ],
                                 "type": "basic"

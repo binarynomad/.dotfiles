@@ -2,6 +2,8 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>AI High Effort Enabled</key>
+	<false/>
 	<key>AI Prompt</key>
 	<string>Return commands suitable for copy/pasting into \(shell) on \(uname). Do NOT include commentary NOR Markdown triple-backtick code blocks as your whole response will be copied into my terminal automatically.
 
@@ -18,22 +20,65 @@ The script should do this: \(ai.prompt)</string>
 	<false/>
 	<key>AIFeatureStreamingResponses</key>
 	<true/>
+	<key>AIManualModelConfigurations</key>
+	<array>
+		<dict>
+			<key>api</key>
+			<integer>1</integer>
+			<key>configurableThinking</key>
+			<integer>0</integer>
+			<key>contextWindowTokens</key>
+			<integer>128000</integer>
+			<key>credential</key>
+			<string>model</string>
+			<key>customHeaders</key>
+			<array/>
+			<key>dynamicModels</key>
+			<false/>
+			<key>functionCalling</key>
+			<integer>1</integer>
+			<key>hostedCodeInterpreter</key>
+			<integer>0</integer>
+			<key>hostedFileSearch</key>
+			<integer>0</integer>
+			<key>hostedWebSearch</key>
+			<integer>0</integer>
+			<key>id</key>
+			<string>3C71F36C-AE48-414E-B435-D71343434070</string>
+			<key>maxResponseTokens</key>
+			<integer>16384</integer>
+			<key>name</key>
+			<string>~z-ai/glm-flash-latest</string>
+			<key>streaming</key>
+			<integer>1</integer>
+			<key>supportsTemperature</key>
+			<integer>1</integer>
+			<key>url</key>
+			<string>https://openrouter.ai/api/v1/chat/completions</string>
+			<key>vectorStore</key>
+			<integer>0</integer>
+			<key>vision</key>
+			<integer>0</integer>
+		</dict>
+	</array>
 	<key>AITermAPI</key>
-	<integer>7</integer>
+	<integer>1</integer>
 	<key>AIVectorStore</key>
 	<integer>0</integer>
 	<key>AIVendor</key>
 	<integer>4</integer>
+	<key>AddNewTabAtEndOfTabs</key>
+	<true/>
 	<key>AdjustWindowForFontSizeChange</key>
 	<true/>
 	<key>AiMaxTokens</key>
-	<integer>200000</integer>
-	<key>AiModel</key>
-	<string>claude-opus-4-8</string>
-	<key>AiResponseMaxTokens</key>
 	<integer>128000</integer>
+	<key>AiModel</key>
+	<string>~z-ai/glm-flash-latest</string>
+	<key>AiResponseMaxTokens</key>
+	<integer>16384</integer>
 	<key>AitermURL</key>
-	<string>https://api.anthropic.com/v1/messages</string>
+	<string>https://openrouter.ai/api/v1/chat/completions</string>
 	<key>AllowClipboardAccess</key>
 	<true/>
 	<key>AlternateMouseScroll</key>
@@ -2268,7 +2313,7 @@ The script should do this: \(ai.prompt)</string>
 	<key>HideScrollbar</key>
 	<true/>
 	<key>HideTab</key>
-	<true/>
+	<false/>
 	<key>HighlightTabLabels</key>
 	<true/>
 	<key>HotKeyBookmark</key>
@@ -2295,6 +2340,8 @@ The script should do this: \(ai.prompt)</string>
 	<integer>7</integer>
 	<key>LeftOption</key>
 	<integer>2</integer>
+	<key>LeftTabBarWidth</key>
+	<real>205</real>
 	<key>MaxVertically</key>
 	<false/>
 	<key>NeverWarnAboutShortLivedSessions_E2D7BBE9-D56A-40F4-910D-4A21D2AFE1E5</key>
@@ -2695,6 +2742,8 @@ The script should do this: \(ai.prompt)</string>
 			<true/>
 			<key>Shortcut</key>
 			<string>B</string>
+			<key>Show Rich Tab Content</key>
+			<false/>
 			<key>Show Status Bar</key>
 			<true/>
 			<key>Silence Bell</key>
@@ -5650,6 +5699,8 @@ The script should do this: \(ai.prompt)</string>
 	<false/>
 	<key>ShowFullScreenTabBar</key>
 	<false/>
+	<key>ShowMenuBarItem</key>
+	<false/>
 	<key>ShowPaneTitles</key>
 	<true/>
 	<key>SmartPlacement</key>
@@ -5699,6 +5750,8 @@ The script should do this: \(ai.prompt)</string>
 	<true/>
 	<key>UseLionStyleFullscreen</key>
 	<true/>
+	<key>UseRecommendedAIModel</key>
+	<false/>
 	<key>VisualIndicatorForEsc</key>
 	<false/>
 	<key>WebKitDefaultFontSize</key>

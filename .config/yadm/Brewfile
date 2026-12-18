@@ -222,6 +222,8 @@ brew "antoniorodr/memo/memo", trusted: true
 brew "cirruslabs/cli/tart"
 # Terraform
 brew "hashicorp/tap/terraform", trusted: true
+# Export photos from Apple Photos app and query the Photos database
+brew "rhettbull/osxphotos/osxphotos", trusted: true
 # Fast CLI for Apple Reminders
 brew "steipete/tap/remindctl", trusted: true
 # TUI-first network scanner with ARP, mDNS, SSDP, and hostname discovery
@@ -390,8 +392,8 @@ mas "Numbers", id: 409203825
 mas "Numbers", id: 361304891
 mas "Obsidian Web Clipper", id: 6720708363
 mas "Okta Verify", id: 490179405
-mas "Pages", id: 409201541
 mas "Pages", id: 361309726
+mas "Pages", id: 409201541
 mas "Remote Desktop", id: 409907375
 mas "Serial", id: 877615577
 mas "Soulver", id: 1508732804
